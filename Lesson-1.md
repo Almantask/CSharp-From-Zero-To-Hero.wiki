@@ -1,5 +1,6 @@
 # Visual Studio
-testing
+![alt text](/img/Solution.PNG "Standard solution layout in VS")
+![alt text](/img/Run "Run program pannel")
 # Every program in a nutshell
 
 # Variables
