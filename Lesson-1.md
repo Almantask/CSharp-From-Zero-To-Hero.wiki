@@ -1,6 +1,6 @@
 # Visual Studio
-[[images/Solution.png]]
-[[images/Run.png]]
+[[images/Lesson1/Solution.png]]
+[[images/Lesson1/Run.png]]
 # Every program in a nutshell
 
 # Variables
