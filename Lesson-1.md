@@ -1,6 +1,6 @@
 # Visual Studio
-![Standard Visual Studio solution](https://github.com/csinn/CSharp-From-Zero-To-Hero.wiki/images/Solution.png)
-![Run project panel](https://github.com/csinn/CSharp-From-Zero-To-Hero.wiki/images/Run.png)
+[[images/Solution.png]]
+[[images/Run.png]]
 # Every program in a nutshell
 
 # Variables
