@@ -1,6 +1,6 @@
 # Visual Studio
-![alt text](/images/Solution.PNG "Standard solution layout in VS")
-![alt text](/images/Run.PNG "Run program pannel")
+[[/images/Solution.PNG|Standard solution layout in VS]]
+[[/images/Run.PNG|Run program pannel]]
 # Every program in a nutshell
 
 # Variables
