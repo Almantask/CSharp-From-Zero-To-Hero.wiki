@@ -1,0 +1,1 @@
+[Lesson 1: Variables and console](https://github.com/Almantask/CSharp-From-Zero-To-Hero/wiki/Lesson-1:-Variables-and-console)
