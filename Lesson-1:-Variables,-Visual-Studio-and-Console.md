@@ -18,7 +18,7 @@ Variables are essentially data. It's hard to imagine a program which could exist
 * Name- how will we refer to a variable? Can only be made of [aA-zZ], _, @, [0-9]. 
 * Value- what data does the variable hold?   
 You can declare a variable without a value, but C# compiler won't let you use it, because it has no value (is not initialized). Example of such error can be seen in the image below.  
-[undefined]
+[[images/Lesson1/undefined.PNG]]
 
 ## Numbers
 Number types are divided into two groups. Whole numbers and numbers with a fraction.
