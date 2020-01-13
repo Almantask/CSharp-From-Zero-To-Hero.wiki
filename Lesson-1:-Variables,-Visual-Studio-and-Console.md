@@ -86,6 +86,7 @@ We can read user input in many different ways, but for now, we will focus on the
 You don't have to always explicitly declare a variable with a type. It might get tedious sometimes, especially when types get more complex and long. Sometimes we either don't care about a type or it's extremely obvious what the type is. By convention, in most cases, we use ``var`` to define a type. For example: ``var name = "Kaisinel;". Type of name, in this case, will be string. Compiler is smart enough to know the type in most cases and when it doesn't, you will have to hint it with explicit types, casting or other...
 
 Note: ``var`` doesn't make C# loose strong-typed language features. If you hover over ``var`` in IDE, you will still see the actual type.
+___
 # Homework
 Read name, surname, age, weight (in kg) and height (in cm) from console.
 1) Print all the info based on the example message below:
