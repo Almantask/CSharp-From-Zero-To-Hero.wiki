@@ -34,6 +34,8 @@ Note: Most whole number types have unsigned versions of them, which double their
 | float    |    32   |  ±1.5 x 10<sup>−45</sup> to ±3.4 x 10<sup>38<sup>   |     f      |
 | double   |    64   |  ±1.5 x 10<sup>−45</sup> to ±3.4 x 10<sup>38</sup>  |     d      |
 | deciaml  |    128  |  ±1.5 x 10<sup>−45</sup> to ±3.4 x 10<sup>38</sup>  |     m      |
+
+
 Default is double.  
 
 Note: if you want to declare a variable as float or decimal, you will need to explicitly say so by either:  
@@ -57,6 +59,8 @@ bool is a logical type. It can be either true or false. Logical variables drive 
 | string   |  string |    string      | 
 | string   |   char  |    string      |
 | string   |   long  |    string      |
+
+
 Note: subtraction is identical, except that we cannot one string from another.  
 Note: adding two values of different types will store the result in type with bigger space. This is done to avoid buffer overflow.
 ## Division & Multiplication
