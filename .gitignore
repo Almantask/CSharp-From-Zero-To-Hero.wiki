@@ -4,3 +4,5 @@
 
 *.sqlite
 *.suo
+/.vs/VSWorkspaceState.json
+/Lesson-1
