@@ -23,23 +23,38 @@ Number types are divided into two groups. Whole numbers and numbers with a fract
 | short    |    16   |      -32 768           |    32,767           |
 | int      |    32   |    -2 147 483 648      |  2 147 483 648      |
 | long     |    64   |    -9x10<sup>18</sup>  | -9x10<sup>18</sup>  |
+Default is int.  
 
-Note: Most whole number types have unsigned versions of them, which double their size. For example short is 32 767 max value, but ushort is 65 535, however, min value of ushort is 0 (no negative.
-
+Note: Most whole number types have unsigned versions of them, which double their size. For example, short is 32 767 max value, but ushort is 65 535, however, min value of ushort is 0 (no negative.
 ### Floating point numbers (numbers with fraction)
-| Type     |   Bits  |  Value                                              |
-|----------|:-------:|----------------------------------------------------:|
-| float    |    32   |  ±1.5 x 10<sup>−45</sup> to ±3.4 x 10<sup>38/<sup>  |   
-| double   |    64   |  ±1.5 x 10<sup>−45</sup> to ±3.4 x 10<sup>38</sup>  |
-| deciaml  |    128  |  ±1.5 x 10<sup>−45</sup> to ±3.4 x 10<sup>38</sup>  |
+| Type     |   Bits  |  Value                                              |   symbol  :|
+|----------|:-------:|----------------------------------------------------:|-----------:|
+| float    |    32   |  ±1.5 x 10<sup>−45</sup> to ±3.4 x 10<sup>38<sup>   |     f      |
+| double   |    64   |  ±1.5 x 10<sup>−45</sup> to ±3.4 x 10<sup>38</sup>  |     d      |
+| deciaml  |    128  |  ±1.5 x 10<sup>−45</sup> to ±3.4 x 10<sup>38</sup>  |     m      |
+Default is double.  
+
+Note: if you want to declare a variable as float or decimal, you will need to explicitly say so by either:  
+A: using type symbol (float f = 2.0f)  
+B: casting (float f = (float) 2.0;  
+*Important*: for money or scientific calculations use decimal.  
 ## Text
+Char- is a single symbol. In order to store  a string use single quotes ('')
+String- is many symbols. In order to store a string use double quotes ("").
 
+Note: you cannot store an empty character (''- won't compile), but you can store an empty string.
 ## Logical
-
+bool is a logical type. It can be either true or false. Logical variables drive logical statements, but about that in later lessons.
 # Arithmetics
-
-## Addition
-
+## Addition results
+| Type1    |   Type2 |  Result type  :|
+|----------|:-------:|---------------:|
+| byte     |   int   |      int       |
+| char     |   char  |      int       |
+| char     |   int   |      int       |
+| string   |  string |    string      | 
+| string   |   char  |    string      |
+| string   |   long  |    string      |
 ## Substraction
 
 ## Division
