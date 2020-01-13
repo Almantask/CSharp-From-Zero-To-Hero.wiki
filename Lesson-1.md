@@ -17,11 +17,12 @@ You can declare a variable without a value, but C# compiler won't let you use it
 ## Numbers
 Number types are divided into two groups. Whole numbers and numbers with a fraction.
 ### Whole numbers
-| Tables   |      Are      |  Cool |
-|----------|:-------------:|------:|
-| col 1 is |  left-aligned | $1600 |
-| col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
+| Type     |   Bits  |  Min value             |      Max value     :|
+|----------|:-------:|-----------------------:|--------------------:|
+| byte     |    8    |         0              |      255:          :|
+| short    |    16   |      -32 768           |    32,767          :|
+| int      |    32   |    -2 147 483 648      |  2 147 483 648     :|
+| long     |    64   |    -9x10<sup>18</sup>  | -9x10<sup>18</sup> :|
 ### Numbers with fraction
 
 ## Text
