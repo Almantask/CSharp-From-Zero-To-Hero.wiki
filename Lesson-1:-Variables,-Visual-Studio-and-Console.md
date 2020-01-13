@@ -24,7 +24,7 @@ Number types are divided into two groups. Whole numbers and numbers with a fract
 | byte     |    8    |         0              |      255:           |
 | short    |    16   |      -32 768           |    32,767           |
 | int      |    32   |    -2 147 483 648      |  2 147 483 648      |
-| long     |    64   |    -9x10<sup>18</sup>  | -9x10<sup>18</sup>  |
+| long     |    64   |    -9x10<sup>18</sup>  |  9x10<sup>18</sup>  |
 
 
 Default is int.  
