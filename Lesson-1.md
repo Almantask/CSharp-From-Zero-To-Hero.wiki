@@ -6,10 +6,23 @@ A program is simply a set of instructions that get compiled and converted to mac
 In the image above you see a view that will show up on the right side (by default) when you open your first Visual Studio project. In .NET, a solution (marked as 1 in illustration) is a container for all files needed that your program is made of. Solution doesn't contain files for your program by itself- that is done by projects. Solutions are made of projects (marked as 2 in illustration).  Project is like a module (or a layer) for a full program, which provides functionality for some part of it. Projects are made of different files, but for now, we will focus .cs file. In order for code to be compiled as C# code, it needs to be put in .cs files (marked as 3 in illustration).
 ## How to run an application?
 [[images/Lesson1/Run.png]]
-In order to run an application, we first need an executable type of project.
+In order to run an application, we first need an executable type of project. The most simple type of executable is a console application. In order to run it, you first need to select a project you want to run (marked as 1 in illustration) and hit the run button (marked as 2 in illustration). As an alternative to run button, you can press F5.
 # Variables
-
+Variables are essentially data. It's hard to imagine a program which could exist without any. For a variable to be meaningful, it needs to have 3 things:  
+* Type- what kind of data can a variable hold? There are 3 primitive variable categories: numbers, text and logical.
+* Name- how will we refer to a variable? Can only be made of [aA-zZ], _, @, [0-9]. 
+* Value- what data does the variable hold?   
+You can declare a variable without a value, but C# compiler won't let you use it, because it has no value (is not initialized). Example of such error can be seen in the image below.  
+[undefined]
 ## Numbers
+Number types are divided into two groups. Whole numbers and numbers with a fraction.
+### Whole numbers
+| Tables   |      Are      |  Cool |
+|----------|:-------------:|------:|
+| col 1 is |  left-aligned | $1600 |
+| col 2 is |    centered   |   $12 |
+| col 3 is | right-aligned |    $1 |
+### Numbers with fraction
 
 ## Text
 
