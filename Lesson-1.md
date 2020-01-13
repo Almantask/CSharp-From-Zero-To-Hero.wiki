@@ -25,6 +25,8 @@ Number types are divided into two groups. Whole numbers and numbers with a fract
 | short    |    16   |      -32 768           |    32,767           |
 | int      |    32   |    -2 147 483 648      |  2 147 483 648      |
 | long     |    64   |    -9x10<sup>18</sup>  | -9x10<sup>18</sup>  |
+
+
 Default is int.  
 
 Note: Most whole number types have unsigned versions of them, which double their size. For example, short is 32 767 max value, but ushort is 65 535, however, min value of ushort is 0 (no negative.
