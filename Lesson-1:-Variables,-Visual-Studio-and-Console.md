@@ -50,8 +50,12 @@ B: casting ``float f = (float) 2.0;``
 *Important*: for money or scientific calculations use decimal.  
 
 ## Text
-Char- is a single symbol. To store  a string use single quotes ('')
+char- is a single symbol.
+To store a char use single quotes ('').
+Example: char myChar = 'a';
+
 String- is many symbols. To store a string use double quotes ("").
+Example: string myStr = "Joe#2020";
 
 Note: you cannot store an empty character (''- won't compile), but you can store an empty string.
 
