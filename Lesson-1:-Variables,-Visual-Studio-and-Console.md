@@ -33,7 +33,7 @@ Number types are divided into two groups. Whole numbers and numbers with a fract
 
 Default is int.  
 
-Note: Most whole number types have unsigned versions of them, which double their size. For example, short is 32 767 max value, but ushort is 65 535, however, min value of ushort is 0 (no negative.
+Note: Most whole number types have unsigned versions of them, which double their size. For example, short is 32 767 max value, but ushort is 65 535, however, min value of ushort is 0 (no negative).
 ### Floating point numbers (numbers with fraction)
 | Type     |   Bits  |  Value                                              |   symbol  :|
 |----------|:-------:|----------------------------------------------------:|-----------:|
@@ -52,10 +52,12 @@ B: casting ``float f = (float) 2.0;``
 ## Text
 char- is a single symbol.
 To store a char use single quotes ('').
-Example: char myChar = 'a';
 
-String- is many symbols. To store a string use double quotes ("").
-Example: string myStr = "Joe#2020";
+`char myChar = 'a';`
+
+string- is many symbols. To store a string use double quotes ("").
+
+`string myStr = "Joe#2020";`
 
 Note: you cannot store an empty character (''- won't compile), but you can store an empty string.
 
