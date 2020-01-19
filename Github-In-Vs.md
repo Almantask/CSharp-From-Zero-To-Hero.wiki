@@ -1,5 +1,91 @@
 ## Work with Open Source in Github and Visual Studio
-# 1)Fork
+# 1) Fork
+## Why?
+Working with open source means that you most likely don't belong to the team who already collaborates on a project.
+However, there must be a way for you to join a project. You need some way to get code to work with.
+The first step for preparing to work with open source code is **forking**.
+## How?
 Navigate to a repository you want to work with.  
-Click the fork button
-[[images/Lesson2/Fork.PNG]]
+Click the **fork** button, which is in the top right corner.
+[[images/Lesson2/Fork.PNG]]  
+Note how repository name changes from 
+```
+csinn/CSharp-From-Zero-To-Hero
+```
+to
+```
+Your-Github-Name/CSharp-From-Zero-To-Hero
+```
+This means that you can now edit the code on your own repository. 
+This doesn't make you the owner of the repository, but this enables you to do all the things that you would normally with your own code.
+You just created a remote repository on your GitHub account. Of to the next step!
+
+# 2) Clone
+## Why?
+Your remote repository is not of much use, unless you can work on it locally.
+In order to work on it locally, you need to pull the remote repository enabling you to work on local repository.
+## How?
+Clone is the command that moves remote repository to your local machine.
+The url you need for the clone command can be found a bit under fork button, called "Clone or download".
+Click the button and it will give you a link to your repository. Copy it.
+[[images/Lesson2/Clone.PNG]]  
+Now open visual studio, go to Team Explorer.
+[[images/Lesson2/Team-Explorer.PNG]]  
+Make sure you are in the Team Explorer tab (1). Click the connect button(2).
+Click Clone (3), copy-paste the repository url (4) and hit the clone button (5).
+[[images/Lesson2/Connector.PNG]]  
+You should see a new item in Local Git Repositories.
+
+# 3) Open the cloned solution
+## Why?
+Cloning a new repository doesn't open it by default.
+Visual Studio also doesn't know which solution should be opened when a new repository is cloned.
+## How?
+Double click the new item in Local Git Repositories in order to open it.
+If repository name is bolded, it means it is now active.
+[[images/Lesson2/Repos.PNG]]  
+The same should be done to solution. Hit home button of Team Explorer and double click the solution (probably the only item in the list) you want to open.
+If the solution is open, it will be bolded.
+[[images/Lesson2/Solution.PNG]]  
+If the solution is open, it will be bolded.
+[[images/Lesson2/Solution.PNG]]  
+Congratulations! This means you know are working on a local repository, the right solution of a forked repository.
+
+# 4) Select the right branch
+## Why?
+Main branch of repository is called master branch. Normally, we don't work directly on it.
+The fork that you did might not have been from master. Also, you might want to switch to different branches in the future.
+For forking purposes, most common branch will be 
+```
+ChapterX/Homework/Y
+```
+## How?
+The process of switching to a branch is called **Chckout**. You can do a checkout by going to team explorer (1), home (2) and hitting the branches button (3)
+[[images/Lesson2/BranchButton.PNG]]  
+The currently active branch is bolded (1). If you want to checkout a different branch, double click it (2).
+[[images/Lesson2/Branching.PNG]]  
+
+# 5) Commit changes
+## Why?
+Eventually you will have done some work. If you don't do anything, your work will be only on your end.
+In order to move local files to local repository, you need to stage and commit them.
+## How?
+In Visual Studio, both steps (stage and commit) are done at the same time by default.
+Open Team Explorer and click Changes button.
+[[images/Lesson2/Changes.PNG]]  
+You will see a text box for a commit message (1) (message for a change list summary). 
+Below you will see all the changes that happened after your last commit (2).
+Describing the changes are mandatory in Visual Studio. Describe what change did you make and hit the commit all button (3).
+[[images/Lesson2/Commit.PNG]]  
+Your files are now safe in local repository. 
+Commit early and often, because it's nice to have descriptive history and revert to a certain point if needed.
+
+# 6) Push changes
+## Why?
+Your changes are in local repository. 
+You need to move changes from local to remote repository so that it can be shared with other people.
+## How?
+In order to move changes from local to remote repository, you will need to do a push.
+Like in previous steps, first go to Home menu of Team Explorer. Click Sync button.
+[[images/Lesson2/SyncButton.PNG]]  
+Now just hit the push button.
