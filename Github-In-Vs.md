@@ -6,7 +6,7 @@ However, there must be a way for you to join a project. You need some way to get
 The first step for preparing to work with open source code is **forking**.
 ## How?
 Navigate to a repository you want to work with.  
-Click the **fork** button, which is in the top right corner.
+Click the **fork** button, which is in the top right corner.  
 [[images/Lesson2/Fork.PNG]]  
 Note how repository name changes from 
 ```
@@ -27,12 +27,12 @@ In order to work on it locally, you need to pull the remote repository enabling 
 ## How?
 Clone is the command that moves remote repository to your local machine.
 The url you need for the clone command can be found a bit under fork button, called "Clone or download".
-Click the button and it will give you a link to your repository. Copy it.
+Click the button and it will give you a link to your repository. Copy it.  
 [[images/Lesson2/Clone.PNG]]  
-Now open visual studio, go to Team Explorer.
+Now open visual studio, go to Team Explorer.  
 [[images/Lesson2/Team-Explorer.PNG]]  
 Make sure you are in the Team Explorer tab (1). Click the connect button(2).
-Click Clone (3), copy-paste the repository url (4) and hit the clone button (5).
+Click Clone (3), copy-paste the repository url (4) and hit the clone button (5).  
 [[images/Lesson2/Connector.PNG]]  
 You should see a new item in Local Git Repositories.
 
@@ -42,12 +42,12 @@ Cloning a new repository doesn't open it by default.
 Visual Studio also doesn't know which solution should be opened when a new repository is cloned.
 ## How?
 Double click the new item in Local Git Repositories in order to open it.
-If repository name is bolded, it means it is now active.
+If repository name is bolded, it means it is now active.  
 [[images/Lesson2/Repos.PNG]]  
 The same should be done to solution. Hit home button of Team Explorer and double click the solution (probably the only item in the list) you want to open.
-If the solution is open, it will be bolded.
+If the solution is open, it will be bolded.  
 [[images/Lesson2/Solution.PNG]]  
-If the solution is open, it will be bolded.
+If the solution is open, it will be bolded.  
 [[images/Lesson2/Solution.PNG]]  
 Congratulations! This means you know are working on a local repository, the right solution of a forked repository.
 
@@ -60,9 +60,9 @@ For forking purposes, most common branch will be
 ChapterX/Homework/Y
 ```
 ## How?
-The process of switching to a branch is called **Chckout**. You can do a checkout by going to team explorer (1), home (2) and hitting the branches button (3)
+The process of switching to a branch is called **Chckout**. You can do a checkout by going to team explorer (1), home (2) and hitting the branches button (3).  
 [[images/Lesson2/BranchButton.PNG]]  
-The currently active branch is bolded (1). If you want to checkout a different branch, double click it (2).
+The currently active branch is bolded (1). If you want to checkout a different branch, double click it (2).  
 [[images/Lesson2/Branching.PNG]]  
 
 # 5) Commit changes
@@ -71,11 +71,11 @@ Eventually you will have done some work. If you don't do anything, your work wil
 In order to move local files to local repository, you need to stage and commit them.
 ## How?
 In Visual Studio, both steps (stage and commit) are done at the same time by default.
-Open Team Explorer and click Changes button.
+Open Team Explorer and click Changes button.  
 [[images/Lesson2/Changes.PNG]]  
 You will see a text box for a commit message (1) (message for a change list summary). 
 Below you will see all the changes that happened after your last commit (2).
-Describing the changes are mandatory in Visual Studio. Describe what change did you make and hit the commit all button (3).
+Describing the changes are mandatory in Visual Studio. Describe what change did you make and hit the commit all button (3).  
 [[images/Lesson2/Commit.PNG]]  
 Your files are now safe in local repository. 
 Commit early and often, because it's nice to have descriptive history and revert to a certain point if needed.
@@ -86,7 +86,7 @@ Your changes are in local repository.
 You need to move changes from local to remote repository so that it can be shared with other people.
 ## How?
 In order to move changes from local to remote repository, you will need to do a push.
-Like in previous steps, first go to Home menu of Team Explorer. Click Sync button.
+Like in previous steps, first go to Home menu of Team Explorer. Click Sync button.  
 [[images/Lesson2/SyncButton.PNG]]  
 In this window you will see outgoing commits (1) and incomming commits (2).
 Outgoing commits are the commits that you made locally.
@@ -94,7 +94,7 @@ Incomming commits are commits that someone made on the remote repository.
 If you have incomming commits you will need to download the changs first.
 This is done using the pull command, but about it later.
 If there are no incomming commits, you are free to press the push button (3).
-Note how all the outgoing comming are gone. This means the changes are now safe in remote repository.
+Note how all the outgoing comming are gone. This means the changes are now safe in remote repository.  
 [[images/Lesson2/Push.PNG]]  
 
 # 7) Create a Pull Request
@@ -106,16 +106,16 @@ You need to make a request for your changes to be reviewed and accepted by the c
 In open source world, request for changes is called a **Pull Request (PR)**.
 PR is like a post on a forum which collaborators will review.
 In order to create a PR from GitHub, open your repository in browser.
-Click the New pull request button.
+Click the New pull request button.  
 [[images/Lesson2/NewPrButton.PNG]]  
 A new window will open. There you will need to select two branches: 
 source branch (1)- a branch which you want to integrate and
 target branch (2)- a branch to which you want to merge your changes.
 Below the branches selection, you can see all the commits that will be included in the change list (3).
-After you made a selection for source and target branches, click the Create pull request button (4).
+After you made a selection for source and target branches, click the Create pull request button (4).  
 [[images/Lesson2/PRCreate.PNG]]  
 A new window will open. There, it's quite straightforward:
 Name your PR (1) and summarize all the changes (2).
-When you are done, click the Create pull request button (3).
+When you are done, click the Create pull request button (3).  
 [[images/Lesson2/PR-content.PNG]]  
 That is it! Your PR is created and mentors will take a look at it as soon as they see it :)
