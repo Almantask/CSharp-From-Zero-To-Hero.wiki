@@ -88,4 +88,34 @@ You need to move changes from local to remote repository so that it can be share
 In order to move changes from local to remote repository, you will need to do a push.
 Like in previous steps, first go to Home menu of Team Explorer. Click Sync button.
 [[images/Lesson2/SyncButton.PNG]]  
-Now just hit the push button.
+In this window you will see outgoing commits (1) and incomming commits (2).
+Outgoing commits are the commits that you made locally.
+Incomming commits are commits that someone made on the remote repository.
+If you have incomming commits you will need to download the changs first.
+This is done using the pull command, but about it later.
+If there are no incomming commits, you are free to press the push button (3).
+Note how all the outgoing comming are gone. This means the changes are now safe in remote repository.
+[[images/Lesson2/Push.PNG]]  
+
+# 7) Create a Pull Request
+## Why?
+People don't know you and they don't trust your changes. 
+Your changes cannot be just merged with the target branch of the source branch you forked from.
+You need to make a request for your changes to be reviewed and accepted by the collaborators of the other repository.
+## How?
+In open source world, request for changes is called a **Pull Request (PR)**.
+PR is like a post on a forum which collaborators will review.
+In order to create a PR from GitHub, open your repository in browser.
+Click the New pull request button.
+[[images/Lesson2/NewPrButton.PNG]]  
+A new window will open. There you will need to select two branches: 
+source branch (1)- a branch which you want to integrate and
+target branch (2)- a branch to which you want to merge your changes.
+Below the branches selection, you can see all the commits that will be included in the change list (3).
+After you made a selection for source and target branches, click the Create pull request button (4).
+[[images/Lesson2/PRCreate.PNG]]  
+A new window will open. There, it's quite straightforward:
+Name your PR (1) and summarize all the changes (2).
+When you are done, click the Create pull request button (3).
+[[images/Lesson2/PR-content.PNG]]  
+That is it! Your PR is created and mentors will take a look at it as soon as they see it :)
