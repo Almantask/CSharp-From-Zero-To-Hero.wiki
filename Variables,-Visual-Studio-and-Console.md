@@ -66,7 +66,7 @@ bool is a logical type. It can be either true or false. Logical variables drive 
 # Arithmetics
 ## Addition results
 | Type1    |   Type2 |  Result type   |
-|----------|:-------:|---------------:|
+|:--------:|:-------:|:--------------:|
 | byte     |   int   |      int       |
 | char     |   char  |      int       |
 | char     |   int   |      int       |
