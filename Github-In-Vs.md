@@ -94,7 +94,7 @@ Incomming commits are commits that someone made on the remote repository.
 If you have incomming commits you will need to download the changs first.
 This is done using the pull command, but about it later.
 If there are no incomming commits, you are free to press the push button (3).
-Note how all the outgoing comming are gone. This means the changes are now safe in remote repository.  
+Note how all the outgoing commits are gone. This means the changes are now safe in remote repository.  
 [[images/Lesson2/Push.PNG]]  
 
 # 7) Create a Pull Request
