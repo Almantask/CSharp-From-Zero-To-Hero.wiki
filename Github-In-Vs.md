@@ -129,14 +129,14 @@ If you don't do anything, in VS you will only have git link to origin.
 This means that if something changes from upstream, you won't be able to sync it with your origin.
 You need to add a link between your local repository and remote upstream.
 ## How?
-First, go to home (1) of Team Explorer and click Settings button (2)
+First, go to home (1) of Team Explorer and click Settings button (2)  
 [[images/Lesson2/Settings.PNG]]  
-Click repository settings
-[[images/Lesson2/RepositorySettings.PNG]]
-Expand the remotes menu (1) and click Add (2)   
-[[images/Lesson2/NewRemote.PNG]]
+Click repository settings  
+[[images/Lesson2/RepositorySettings.PNG]]  
+Expand the remotes menu (1) and click Add (2)  
+[[images/Lesson2/NewRemote.PNG]]  
 In the new window, enter the new remote name(1) (recommended to call it upstream), paste the forked repository URL (2)
-and hit the add button (3). 
+and hit the add button (3).  
 [[images/Lesson2/Upstream.PNG]]
-That's it! next time you fetch/pull (1) or push (2) you will be able to select the upstream (3)
+That's it! next time you fetch/pull (1) or push (2) you will be able to select the upstream (3)  
 [[images/Lesson2/SelectUpstream.PNG]]
