@@ -139,4 +139,12 @@ In the new window, enter the new remote name(1) (recommended to call it upstream
 and hit the add button (3).  
 [[images/Lesson2/Upstream.PNG]]  
 That's it! next time you fetch/pull (1) or push (2) you will be able to select the upstream (3)  
-[[images/Lesson2/SelectUpstream.PNG]]
+[[images/Lesson2/SelectUpstream.PNG]]  
+One more thing to note. If something changes on any remote, you won't see those changes locally, unless you fetch that remote.
+So to see if there is a new homework you can fetch upstream master OR as mentioned before.
+There is an alternative, more visual way to do so too.
+Open branches window. You will notice origin (1) as well as upstream (2)
+Expand upstream, right click on master (3), press fetch (4)
+[[images/Lesson2/FetchUpstream.PNG]]  
+That's it, you will see all the new branches and will no longer need to re-fork. 
+You can simply create a new branch from the selected remote branch and you're good! :)
