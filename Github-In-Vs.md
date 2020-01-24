@@ -122,7 +122,7 @@ That is it! Your PR is created and people will take a look at it as soon as they
 ____
 # 8) Sync with original fork
 ## Why?
-After you forked a repository, you will end up with 2 repositories:
+After you forked a repository, you will end up with 2 repositories:  
 **Origin**- your own remote repository,  
 **Upstream**- original source repository that you cloned.  
 If you don't do anything, in VS you will only have git link to origin.
