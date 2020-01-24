@@ -137,6 +137,6 @@ Expand the remotes menu (1) and click Add (2)
 [[images/Lesson2/NewRemote.PNG]]  
 In the new window, enter the new remote name(1) (recommended to call it upstream), paste the forked repository URL (2)
 and hit the add button (3).  
-[[images/Lesson2/Upstream.PNG]]
+[[images/Lesson2/Upstream.PNG]]  
 That's it! next time you fetch/pull (1) or push (2) you will be able to select the upstream (3)  
 [[images/Lesson2/SelectUpstream.PNG]]
