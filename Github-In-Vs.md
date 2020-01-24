@@ -60,7 +60,7 @@ For forking purposes, most common branch will be
 ChapterX/Homework/Y
 ```
 ## How?
-The process of switching to a branch is called **Chckout**. You can do a checkout by going to team explorer (1), home (2) and hitting the branches button (3).  
+The process of switching to a branch is called **Chckout**. You can do a checkout by going to team explorer, home (1) and hitting the branches button (2).  
 [[images/Lesson2/BranchButton.PNG]]  
 The currently active branch is bolded (1). If you want to checkout a different branch, double click it (2).  
 [[images/Lesson2/Branching.PNG]]  
@@ -118,4 +118,25 @@ A new window will open. There, it's quite straightforward:
 Name your PR (1) and summarize all the changes (2).
 When you are done, click the Create pull request button (3).  
 [[images/Lesson2/PR-content.PNG]]  
-That is it! Your PR is created and mentors will take a look at it as soon as they see it :)
+That is it! Your PR is created and people will take a look at it as soon as they see it :)
+____
+# 8) Sync with original fork
+## Why?
+After you forked a repository, you will end up with 2 repositories.
+**Origin**- your own remote repository,  
+**Upstream**- original source repository that you cloned,  
+If you don't do anything, in VS you will only have git link to origin.
+This means that if something changes from upstream, you won't be able to sync it with your origin.
+You need to add a link between your local repository and remote upstream.
+## How?
+First, go to home (1) of Team Explorer and click Settings button (2)
+[[images/Lesson2/Settings.PNG]]  
+Click repository settings
+[[images/Lesson2/RepositorySettings.PNG]]
+Expand the remotes menu (1) and click Add (2)   
+[[images/Lesson2/NewRemote.PNG]]
+In the new window, enter the new remote name(1) (recommended to call it upstream), paste the forked repository URL (2)
+and hit the add button (3). 
+[[images/Lesson2/Upstream.PNG]]
+That's it! next time you fetch/pull (1) or push (2) you will be able to select the upstream (3)
+[[images/Lesson2/SelectUpstream.PNG]]
