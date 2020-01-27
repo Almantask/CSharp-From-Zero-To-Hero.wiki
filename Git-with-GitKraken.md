@@ -2,7 +2,7 @@
 ![GitKraken Background](https://www.gitkraken.com/downloads/gk-desktops/axosoft-gitkraken-squiggle-landscape.jpg)
 ## The following video is a comprehensive guide on How to use GitHub with GitKraken
 
-[How to use Github with GitKraken](https://www.youtube.com/watch?v=FNgHFFfI4YE)
+[Full Tutorial Video](https://youtu.be/FNgHFFfI4YE) **~51min**
 
 * What is a Git repository? ([1:33](https://youtu.be/FNgHFFfI4YE?t=93))
 * Working with remote repositories and GitHub ([2:29](https://youtu.be/FNgHFFfI4YE?t=149))
