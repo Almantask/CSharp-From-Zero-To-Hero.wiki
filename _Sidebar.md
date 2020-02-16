@@ -12,5 +12,5 @@
 [Chapter 11: Security (Q4)](Security)  
 ___
 #### Boot camp specials
-[Mock job interviews](Extras/Job-interviews)  
-[Podcasts](Extras/Podcasts)  
+[Mock job interviews](Job-interviews)  
+[Podcasts](Podcasts)  
