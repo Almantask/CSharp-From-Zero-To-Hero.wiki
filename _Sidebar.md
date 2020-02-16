@@ -1,5 +1,5 @@
 #### Lesson material
-[Chapter 1: Fundamentals](Chapter1/_Fundamentals)  
+[Chapter 1: Fundamentals](Chapter1/_Fundamentals.md)  
 [Chapter 2: Object Oriented Programming (to be started 2/19/2020)](Chapter2/_OOP)  
 [Chapter 3: Intermediate C# (Q2)](Chapter3/_Intermediate-CSharp)  
 [Chapter 4: Testing (Q2)](Chapter4/_Testing)  

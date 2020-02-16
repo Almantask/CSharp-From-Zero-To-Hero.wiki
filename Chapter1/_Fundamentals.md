@@ -7,4 +7,4 @@
 [Lesson 7: String](String)  
 [Lesson 8: Files and errors](Files-and-errors)  
 [Lesson 9: Encoding](Encoding)  
-[Lesson 10: Random and mod](Random-and-mod)
+[Lesson 10: Random and mod](Random-and-mod)  
