@@ -32,16 +32,43 @@ Twitch: https://www.twitch.tv/videos/540125670
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/blob/Chapter1/Lesson/Logical-Flow/Src/BootCamp.Chapter/Program.cs  
 Youtube: https://youtu.be/uuCx4T3NqmU  
  
-Saturday at 10:51 PM  
+01/25/2020  
 Lesson 5: Loops and arrays  
 Slides: https://docs.google.com/presentation/d/1drg2UNGkh2SypFR5MH7pcNbUYlii-tQXqVkh1qQh_Z0/edit?usp=sharing  
 Twitch: https://www.twitch.tv/videos/541694181  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Lesson/Arrays-And-Loops  
 Youtube: https://youtu.be/9ujXBUQx3Ns  
  
-Yesterday at 10:20 PM   
+01/29/2020  
 Lesson 6: Debugging  
 Slides: https://docs.google.com/presentation/d/1lZIrCHTiHfWRxeP1X9upnayI0TtVmeYut0-Z13z_FpQ/edit?usp=sharing  
 Twitch video: https://www.twitch.tv/videos/543731388  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Lesson/Debugging  
-Youtube:  
+Youtube: https://youtu.be/dNe6-lPN6OE  
+
+02/02/2020  
+Lesson 7: String  
+Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Lesson/String  
+Youtube: https://youtu.be/SWMxiZyl9H0  
+Code: https://github.com/csinn/CSharp-From-Zero-To-Hero/blob/Chapter1/Lesson/String/Src/BootCamp.Chapter/Program.cs  
+
+02/06/2020
+Lesson 8: files and errors
+Twitch: https://www.twitch.tv/videos/547807203?t=00h11m20s
+Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Lesson/Files-And-Errors/Src/BootCamp.Chapter
+Slides: https://docs.google.com/presentation/d/11jD_TazdFlS6sUA4w2yZYgPZc8UK9aV0i0X5S-Ck_xY/edit?usp=sharing
+Youtube: https://youtu.be/K-ca77WPkAY
+
+
+Lesson 9: encoding
+Twitch: https://www.twitch.tv/videos/549457344
+Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Lesson/Encoding
+Slides: https://docs.google.com/presentation/d/1xLch_r4sAV47Eek8fzDh2tY9DMgTVGoMe2Sb6CP_3hk/edit?usp=sharing
+Youtube: https://youtu.be/SykWr2LAr0s
+
+
+Lesson 10: Random
+Twitch: https://www.twitch.tv/videos/550929521
+Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Lesson/Random
+Slides: https://docs.google.com/presentation/d/1qG7JcR2hWir_mml4y6ndw1WeNe7QJcIvc-iv-bAoSeY/edit?usp=sharing
+Youtube: https://youtu.be/2ZhiQ4lCHsA

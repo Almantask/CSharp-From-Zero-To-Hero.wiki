@@ -1,0 +1,3 @@
+[Podcast #1: Common beginner mistakes](https://anchor.fm/devmappodcast/episodes/Season-2-Premier--C-Sharp-Bootcamp-eam5df)  
+[Podcast #2: OOP. Why does it matter? (On 2/23/2020)]()  
+More coming soon...  
