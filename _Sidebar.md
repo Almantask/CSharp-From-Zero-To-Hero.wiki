@@ -14,4 +14,3 @@ ___
 #### Boot camp specials
 [Mock job interviews](Job-interviews)  
 [Podcasts](Podcasts)  
-[Live lesson recordings and the related material links](Material)  
