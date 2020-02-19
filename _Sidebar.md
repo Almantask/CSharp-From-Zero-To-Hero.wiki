@@ -10,6 +10,8 @@
 [Chapter 9: Async programming (Q3)](Async-programming)  
 [Chapter 10: Web Api (Q3)](Web-Api)  
 [Chapter 11: Security (Q4)](Security)  
+
+[Live lesson recordings and the related material links](Material)  
 ___
 #### Boot camp specials
 [Mock job interviews](Job-interviews)  
