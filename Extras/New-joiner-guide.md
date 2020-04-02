@@ -39,7 +39,7 @@ Homework will not be considered complete, if grade is D or lower.
 ### Auto build and auto tests
 In order to find out if your code works not just on your machine but in all environments, check the build status. 
 In PR you will see Azure Pipelines and it should have x check passed. 
-![Build-Status](Build-status-success.PNG)  
+![Build-Status](images/Extras/Guide/Build-status-success.PNG)  
 In case tests (or build in general) fails, you can click on the check to see the errors.
 Normally you need to scroll a bit down to get the detailed error- reasons why your build failed.
 
