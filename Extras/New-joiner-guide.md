@@ -53,10 +53,29 @@ Your homework is officially done when PR is closed.
 If you want to join as either mentor or pupil or have any questions, please refer to our discord Community.  
 https://discord.gg/rCMKcUU
 
-# Schedule
+# Live lessons
+All lessons happen live on https://www.twitch.tv/kaisinnel  
+You don't need to have a Twitch account in order to just watch.
+However if you want to ask any questions, you will need it.
+
+## Live lesson structure
+Every lesson is aimed to be arround 1 academic hour and is made out of 3 parts:
+1) Theory- 30 min talk out of slides about a given topic
+2) Live coding- 30 min working through the questions by giving examples in code
+3) Kahoot quiz- 30 min to double check what student's learned
+
+At the end of theory I request the following:  
+"Please write 1 thing that you think you understood well
+and 1 thing that you would like to understand better or didn't understand"
+I will then look at the answers and give a quick comment before delving into live-coding.
+This will be asked on top of "do you have any questions" in order to ask students to give small points in their own words,
+to see if they understood anything or not.
+
+## Schedule
 The lessons will take place on Wednessday and Saturday 9 o clock (GMT +2).
 After every lesson the homework will be annnouned and will also be placed in the discord bc-homework channel.
 Also the slides and the video's can be found on the discord channel but then in the bc-material channel. 
+Sometimes lessons are postponed by 1 hour.
 
 # Requirements
 Visual Studio Community 2019 or similar with Web Development and desktop development workloads.  
