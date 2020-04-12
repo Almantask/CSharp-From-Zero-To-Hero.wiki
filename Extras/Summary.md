@@ -1,11 +1,11 @@
 # Material summary
 ## Chapter 1: Fundamentals
 **Lesson 1: variables and console**  
+Git: https://github.com/Almantask/CSharp-From-Zero-To-Hero/blob/Chapter1/Lesson/Variables-And-Console/Src/BootCamp.Chapter1/Program.cs  
 Slides: https://docs.google.com/presentation/d/1k3hNBxZSCWA2uAF8XA5mBVM-zgG7UcFi_0t2nN1Zaak/edit?usp=sharing  
-Code: https://github.com/Almantask/CSharp-From-Zero-To-Hero/blob/Chapter1/Lesson/Variables-And-Console/Src/BootCamp.Chapter1/Program.cs  
 Youtube: https://youtu.be/wwnDtE6Z-ic  
-Wiki: https://github.com/csinn/CSharp-From-Zero-To-Hero/wiki/Lesson-1:-Variables,-Visual-Studio-and-Console  
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Homework/1And2
+Wiki: https://github.com/csinn/CSharp-From-Zero-To-Hero/wiki/Lesson-1:-Variables,-Visual-Studio-and-Console  
 
 **Lesson 2: Git and work with it in VS**  
 Slides: https://docs.google.com/presentation/d/1wmfYL9QZR2amAVHCrbeObsJ5MQkk9buWDDJHqZbcbdM/edit?usp=sharing  
@@ -14,53 +14,59 @@ Wiki: https://github.com/csinn/CSharp-From-Zero-To-Hero/wiki/Github-In-Vs
 Learn branching: https://learngitbranching.js.org/  
 
 **Lesson 3: Functions**  
-Slides: https://docs.google.com/presentation/d/1p5SWHATsSFk7WQlm183JLFFDUa9xV64ZhIwYJnfCxKs/edit?usp=sharing  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Lesson/Functions  
+Slides: https://docs.google.com/presentation/d/1p5SWHATsSFk7WQlm183JLFFDUa9xV64ZhIwYJnfCxKs/edit?usp=sharing  
 Youtube: https://youtu.be/oEkjT56I_fk  
+Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Homework/3  
 Wiki: https://github.com/csinn/CSharp-From-Zero-To-Hero/wiki/Functions  
-Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Homework/3
 
 **Lesson 4: Logical flow**  
-Slides: https://docs.google.com/presentation/d/1UBuFbvh4H7CtyCP9NnWOa3cTOZmb8zjDJjZCxhG-D2I/edit?usp=sharing  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/blob/Chapter1/Lesson/Logical-Flow/Src/BootCamp.Chapter/Program.cs  
+Slides: https://docs.google.com/presentation/d/1UBuFbvh4H7CtyCP9NnWOa3cTOZmb8zjDJjZCxhG-D2I/edit?usp=sharing  
 Youtube: https://youtu.be/uuCx4T3NqmU  
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Homework/4
+Wiki:  
 
 **Lesson 5: Loops and arrays**  
-Slides: https://docs.google.com/presentation/d/1drg2UNGkh2SypFR5MH7pcNbUYlii-tQXqVkh1qQh_Z0/edit?usp=sharing  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Lesson/Arrays-And-Loops  
+Slides: https://docs.google.com/presentation/d/1drg2UNGkh2SypFR5MH7pcNbUYlii-tQXqVkh1qQh_Z0/edit?usp=sharing  
 Youtube: https://youtu.be/9ujXBUQx3Ns  
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Homework/5
+Wiki:  
 
 **Lesson 6: Debugging**  
-Slides: https://docs.google.com/presentation/d/1lZIrCHTiHfWRxeP1X9upnayI0TtVmeYut0-Z13z_FpQ/edit?usp=sharing  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Lesson/Debugging  
+Slides: https://docs.google.com/presentation/d/1lZIrCHTiHfWRxeP1X9upnayI0TtVmeYut0-Z13z_FpQ/edit?usp=sharing  
 Youtube: https://youtu.be/dNe6-lPN6OE  
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Homework/6
+Wiki:  
 
 **Lesson 7: String**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Lesson/String  
 Youtube: https://youtu.be/SWMxiZyl9H0  
-Code: https://github.com/csinn/CSharp-From-Zero-To-Hero/blob/Chapter1/Lesson/String/Src/BootCamp.Chapter/Program.cs  
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Homework/7
+Wiki:  
 
 **Lesson 8: files and errors**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Lesson/Files-And-Errors/Src/BootCamp.Chapter  
 Slides: https://docs.google.com/presentation/d/11jD_TazdFlS6sUA4w2yZYgPZc8UK9aV0i0X5S-Ck_xY/edit?usp=sharing  
 Youtube: https://youtu.be/K-ca77WPkAY  
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Homework/8
+Wiki:  
 
 **Lesson 9: encoding**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Lesson/Encoding  
 Slides: https://docs.google.com/presentation/d/1xLch_r4sAV47Eek8fzDh2tY9DMgTVGoMe2Sb6CP_3hk/edit?usp=sharing  
 Youtube: https://youtu.be/SykWr2LAr0s  
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Homework/9
+Wiki:  
 
 **Lesson 10: Random**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Lesson/Random  
 Slides: https://docs.google.com/presentation/d/1qG7JcR2hWir_mml4y6ndw1WeNe7QJcIvc-iv-bAoSeY/edit?usp=sharing  
 Youtube: https://youtu.be/2ZhiQ4lCHsA  
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Homework/10
+Wiki:  
 
 ## Chapter 2: OOP
 **Lesson 1: Intro to paradigms, OOP and Encapsulation**  
@@ -68,24 +74,28 @@ Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter2/Lesson/Enca
 Slides: https://docs.google.com/presentation/d/1gp-qFGU24h1DHQzuaCycp6HtvpJmw7-WPjki04ETtrk/edit?usp=sharing  
 Youtube:  https://youtu.be/GHteKkvP4nU
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter2/Homework/1
+Wiki:  
 
 **Lesson 2: Inheritance**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter2/Lesson/Inheritance/Src/BootCamp.Chapter  
-Slides: https://docs.google.com/presentation/d/1fS_QJbaOtOY-KIo8G99vBqhur4r4DQqxnVtlG-G0Wu0/edit?usp=sharing
+Slides: https://docs.google.com/presentation/d/1fS_QJbaOtOY-KIo8G99vBqhur4r4DQqxnVtlG-G0Wu0/edit?usp=sharing  
 Youtube: https://youtu.be/cJd2J8aYbwI  
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter2/Homework/2
+Wiki:  
 
 **Lesson 3: Abstract and virtual**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/blob/Chapter2/Lesson/Virtual-And-Abstract/Src/BootCamp.Chapter/Program.cs  
 Slides: https://docs.google.com/presentation/d/1QOO8SHC8KL8TrnnxD3Y-VL38Mkkk80-myY8jpmQwT1Y/edit?usp=sharing  
 Youtube: https://youtu.be/BT6VJykKYt4  
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter2/Homework/3
+Wiki:  
 
 **Lesson 4: Interface- the ultimate abstraction**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter2/Lesson/Interface-The-Ultimate-Abstraction/Src/BootCamp.Chapter  
 Slides: https://docs.google.com/presentation/d/1-mH8nZwtcZonV30kA-MQgf7kTe-pxfJNsHMpNfqpZ-E/edit?usp=sharing  
 Youtube: https://youtu.be/qwovnjTdObI  
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter2/Homework/4
+Wiki:  
 
 ## Chapter 3: Sweet C#
 **Lesson 1: C# goodies: lists and properties and enum**  
@@ -93,12 +103,14 @@ Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Lesson/List
 Slides: https://docs.google.com/presentation/d/15Sd-iMnULTtne0gRNYi3hhfxJiI-CUmh6jl-LzIR0Qg/edit?usp=sharing  
 Youtube: https://youtu.be/5z4wb1FX7E4?t=312  
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Homework/1
+Wiki:  
 
 **Lesson 2: int, out, ref**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Lesson/in-out-ref  
 Slides: https://docs.google.com/presentation/d/1lvb51XOQuaAsPYIIabQUZwZSOArgkepDtxUHbDkF2nA/edit?usp=sharing  
 Youtube: https://youtu.be/0kA9a8Odbz0  
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Homework/2
+Wiki:  
 
 **Lesson 3: Null related operators and more sugar**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Lesson/Null-related-operators  
@@ -107,6 +119,7 @@ Youtube:
 P1: https://www.twitch.tv/videos/569913297  
 P2: https://youtu.be/fTl4u89-WIk  
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Homework/3
+Wiki:  
 
 **Lesson 4: Generics**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Lesson/Generics/Src/BootCamp.Chapter  
@@ -115,12 +128,14 @@ Youtube:
 P1: https://youtu.be/qaMqVn0-Irg
 P2: https://youtu.be/pxx-2oqDqT8
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Homework/4
+Wiki:  
 
 **Lesson 5: Multidimensional arrays, jagged arrays, dictionary**  
 Git:  https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Lesson/N-Arrays-And-Dictionary  
 Slides: https://docs.google.com/presentation/d/1oUrQ5uR9viG32FjV4mLiXWdGsdCLhsXBx-QVEm0DlpI/edit?usp=sharing  
 Youtube: https://youtu.be/BBZlLA4ezxU
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Homework/5
+Wiki:  
 
 **Lesson 6: delegates**   
 Git:  https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/delegates/Src  
@@ -129,45 +144,91 @@ Youtube:
 P1: https://youtu.be/J5FsEzpvRaU?t=1  
 P2: https://youtu.be/oH9vq1Y6UvU  
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Homework/6
+Wiki:  
 
 **Lesson 7: Extension methods and IEnumerable**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Lesson/Extension-Enumerable  
 Slides: https://docs.google.com/presentation/d/1CrTcaE6G2JTMz-ZpojHBM0PpZsIIqN26ynLqSctvREY/edit?usp=sharing  
 Youtube: https://youtu.be/UHSg6HJ45TQ  
+Homework: Merged with lesson 8
 Wiki:  
 
 **Lesson 8: LINQ**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Lesson/LINQ-Basics  
 Slides: https://docs.google.com/presentation/d/1CJYaPmmtoYHeh7DnOzZ1aneN0gJmPdgu1lrThDf47nk/edit?usp=sharing  
 Youtube: https://youtu.be/61o36caHTQM  
+Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Homework/7And8  
 Wiki:  
 
 **Lesson 9: Advanced LINQ**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Lesson/LINQ-Advanced  
 Slides: https://docs.google.com/presentation/d/1NwLmMH72Q-Ya84a9voXW9clHdQWeQBYxnre58Rv7xjg/edit?usp=sharing  
 Youtube: https://youtu.be/_P5FlpcQ27E  
+Homework:  
 Wiki:  
 
 **Lesson 10: Attributes**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Lesson/Attributes  
 Slides: https://docs.google.com/presentation/d/1g4dOcJSJrQeioBL_9KIoQAsp9-LwF7hMX0QpZKVOyQE/edit?usp=sharing  
 YouTube: https://www.youtube.com/watch?v=TrhYtKQXQos  
+Homework:  
 Wiki:  
 
 **Lesson 11: Serialization: Json and XML**  
 Git:  
 slides:  
 YouTube:  
+Homework:  
 Wiki:  
 
 **Lesson 12: Operators overloading**  
 Git:  
 slides:  
 YouTube:  
+Homework:  
 Wiki:  
 
 **Lesson 13: Expressions trees, unsafe code and other niche subjects of C#**  
 Git:  
 slides:  
 YouTube:  
+Homework:  
 Wiki:  
+
+## Chapter 4: TDD
+**Lesson 1: Arrange, act, assert; Setup & teardown**  
+Git:  
+slides:  
+YouTube:  
+Homework:  
+Wiki:  
+
+**Lesson 2: Integration vs unit tests**  
+Git:  
+slides:  
+YouTube:  
+Homework:  
+Wiki:  
+
+**Lesson 3: Design for testability and TDD**  
+Git:  
+slides:  
+YouTube:  
+Homework:  
+Wiki:  
+
+**Lesson 4: How to write less code and test easier**  
+Git:  
+slides:  
+YouTube:  
+Homework:  
+Wiki:  
+
+**Lesson 5: FluentAssertions, Autofixture**  
+Git:  
+slides:  
+YouTube:  
+Homework:  
+Wiki:  
+
+To be continued...
