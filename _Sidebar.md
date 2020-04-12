@@ -11,7 +11,7 @@
 [Chapter 10: Web Api (Q3)](Web-Api)  
 [Chapter 11: Security (Q4)](Security)  
 
-[Live lesson recordings and the related material links (to be split)](Material)  
+[Full material](Summary)  
 ___
 #### Boot camp specials
 [Mock job interviews](Job-interviews)  
