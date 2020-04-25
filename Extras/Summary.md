@@ -105,7 +105,7 @@ Youtube: https://youtu.be/5z4wb1FX7E4?t=312
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Homework/1  
 Wiki:  
 
-**Lesson 2: int, out, ref**  
+**Lesson 2: in, out, ref**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Lesson/in-out-ref  
 Slides: https://docs.google.com/presentation/d/1lvb51XOQuaAsPYIIabQUZwZSOArgkepDtxUHbDkF2nA/edit?usp=sharing  
 Youtube: https://youtu.be/0kA9a8Odbz0  
