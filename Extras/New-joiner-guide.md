@@ -84,4 +84,7 @@ Visual Studio Community 2019 or similar with Web Development and desktop develop
 
 Patience and persistence  
 Git installed  
-Github account  
+Github account 
+
+## Initial setup for Visual Studio 
+https://youtu.be/Zm0bNCrfUvw
