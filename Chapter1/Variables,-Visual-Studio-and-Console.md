@@ -112,3 +112,6 @@ Tom Jefferson is 19 years old, his weight is 50 kg and his height is 156.5 cm.
 ```
 2) Calculate and print body-mass index (BMI)
 3) Do 1 and 2 for another person.
+
+# How to do your initial setup for Visual Studio
+https://youtu.be/Zm0bNCrfUvw
