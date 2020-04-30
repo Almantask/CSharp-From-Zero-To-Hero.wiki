@@ -175,24 +175,25 @@ Homework:
 Wiki:  
 
 **Lesson 11: Serialization: Json and XML**  
-Git:  
-slides:  
-YouTube:  
-Homework:  
+Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Lesson/Serialization  
+Slides: https://docs.google.com/presentation/d/1aBuXCsi2myuYO2chE1ZL-iFqz_eDHgC3P4l-4DI4PR0/edit?usp=sharing  
+YouTube: https://youtu.be/IAqfI70E75o
+Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Homework/11  
 Wiki:  
 
 **Lesson 12: Operators overloading**  
-Git:  
-slides:  
-YouTube:  
-Homework:  
+Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Lesson/OperatorsOverloading  
+Slides: https://docs.google.com/presentation/d/1aZp2sjYo5YvqcI6uBprOeH5dyJLwYFNY9wCwafx3K0w/edit?usp=sharing  
+YouTube: https://youtu.be/1cNb3AqM7_s  
+Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Homework/12  
 Wiki:  
 
 **Lesson 13: Expressions trees, unsafe code and other niche subjects of C#**  
-Git:  
-slides:  
+Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Lesson/ExoticButUseful/Src/BootCamp.Chapter  
+Slides: https://docs.google.com/presentation/d/1vvp5qDh6_cr4lD7rG4zmKzdv4jyQVjeRU77EVk3VIEg/edit?usp=sharing  
 YouTube:  
-Homework:  
+https://youtu.be/VcoylinL8Rg  
+https://youtu.be/y-QGBRRmeRE  
 Wiki:  
 
 ## Chapter 4: TDD
