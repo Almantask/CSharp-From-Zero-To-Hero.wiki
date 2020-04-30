@@ -177,7 +177,7 @@ Wiki:
 **Lesson 11: Serialization: Json and XML**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Lesson/Serialization  
 Slides: https://docs.google.com/presentation/d/1aBuXCsi2myuYO2chE1ZL-iFqz_eDHgC3P4l-4DI4PR0/edit?usp=sharing  
-YouTube: https://youtu.be/IAqfI70E75o
+YouTube: https://youtu.be/IAqfI70E75o  
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Homework/11  
 Wiki:  
 
