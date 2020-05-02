@@ -197,35 +197,35 @@ https://youtu.be/y-QGBRRmeRE
 Wiki:  
 
 ## Chapter 4: TDD
-**Lesson 1: Arrange, act, assert; Setup & teardown**  
+**Lesson 1: 3A**  
+Git:  
+slides:  
+YouTube:  
+Homework:  
+Wiki:   
+
+**Lesson 2: Design for testability and TDD**  
 Git:  
 slides:  
 YouTube:  
 Homework:  
 Wiki:  
 
-**Lesson 2: Integration vs unit tests**  
+**Lesson 3: Integration vs unit tests**  
 Git:  
 slides:  
 YouTube:  
 Homework:  
 Wiki:  
 
-**Lesson 3: Design for testability and TDD**  
+**Lesson 4: FluentAssertions, Autofixture**  
 Git:  
 slides:  
 YouTube:  
 Homework:  
 Wiki:  
 
-**Lesson 4: How to write less code and test easier**  
-Git:  
-slides:  
-YouTube:  
-Homework:  
-Wiki:  
-
-**Lesson 5: FluentAssertions, Autofixture**  
+**Lesson 5: Patterns for testing**  
 Git:  
 slides:  
 YouTube:  
