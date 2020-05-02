@@ -232,4 +232,11 @@ YouTube:
 Homework:  
 Wiki:  
 
+**Lesson 6: Other types of testing**  
+Git:  
+slides:  
+YouTube:  
+Homework:  
+Wiki:  
+
 To be continued...
