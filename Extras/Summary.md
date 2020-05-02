@@ -197,7 +197,7 @@ https://youtu.be/y-QGBRRmeRE
 Wiki:  
 
 ## Chapter 4: TDD
-**Lesson 1: 3A's and xUnit**  
+**Lesson 1: Arrange, Act, Assert; xUnit**  
 Git:  
 slides:  
 YouTube:  
