@@ -116,19 +116,19 @@ Wiki:
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Lesson/Null-related-operators  
 Slides: https://docs.google.com/presentation/d/1lemZ1Pz23wag-oZb4V6O813rVyavxiNGa3_RKXDQmb8/edit?usp=sharing  
 Youtube:  
-P1: https://www.twitch.tv/videos/569913297  
-P2: https://youtu.be/fTl4u89-WIk  
+P1: https://youtu.be/fTl4u89-WIk  
+P2: https://youtu.be/mh0w2T7-5KM  
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Homework/3  
 Wiki:  
 
 **Lesson 4: Generics**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Lesson/Generics/Src/BootCamp.Chapter  
 Slides: https://docs.google.com/presentation/d/1jwmbf0IAhLgV_s1LxZQSGL9YCAwqz1pIinZPxVsoVP4/edit?usp=sharing  
-Youtube: 
-P1: https://youtu.be/qaMqVn0-Irg
-P2: https://youtu.be/pxx-2oqDqT8
+Youtube:  
+P1: https://youtu.be/pxx-2oqDqT8  
+P2: https://youtu.be/qaMqVn0-Irg  
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Homework/4  
-Wiki:  
+Wiki: 
 
 **Lesson 5: Multidimensional arrays, jagged arrays, dictionary**  
 Git:  https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Lesson/N-Arrays-And-Dictionary  
@@ -138,10 +138,10 @@ Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Homewo
 Wiki:  
 
 **Lesson 6: delegates**   
-Git:  https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/delegates/Src  
+Git:  https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Lesson/Delegates/  
 Slides: https://docs.google.com/presentation/d/1GYaK-CvUjeU7RMgt3ZfoFdqmm99p4RokXR_z1gkzzBM/edit?usp=sharing  
 Youtube:  
-P1: https://youtu.be/J5FsEzpvRaU?t=1  
+P1: https://youtu.be/J5FsEzpvRaU  
 P2: https://youtu.be/oH9vq1Y6UvU  
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter3/Homework/6  
 Wiki:  
