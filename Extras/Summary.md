@@ -204,35 +204,42 @@ YouTube:
 Homework:  
 Wiki:   
 
-**Lesson 2: Design for testability and TDD**  
+**Lesson 2: Mocking and testability**  
+Git:  
+slides:  
+YouTube:  
+Homework:  
+Wiki:   
+
+**Lesson 3: TDD**  
 Git:  
 slides:  
 YouTube:  
 Homework:  
 Wiki:  
 
-**Lesson 3: Integration vs unit tests**  
+**Lesson 4: Integration vs unit tests**  
 Git:  
 slides:  
 YouTube:  
 Homework:  
 Wiki:  
 
-**Lesson 4: FluentAssertions, Autofixture**  
+**Lesson 5: FluentAssertions, Autofixture**  
 Git:  
 slides:  
 YouTube:  
 Homework:  
 Wiki:  
 
-**Lesson 5: Patterns for testing**  
+**Lesson 6: Patterns for testing**  
 Git:  
 slides:  
 YouTube:  
 Homework:  
 Wiki:  
 
-**Lesson 6: Other types of testing**  
+**Lesson 7: Other types of testing**  
 Git:  
 slides:  
 YouTube:  
