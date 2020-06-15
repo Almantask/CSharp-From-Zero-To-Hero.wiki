@@ -205,10 +205,10 @@ Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter4/Homewo
 Wiki:  
 
 **Lesson 2: Mocking and testability**  
-Git:  https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter4/Lesson/Design-For-Testability-And-Mocking  
-slides:  https://docs.google.com/presentation/d/1mwfRR9vtwnG1UnRUI8pjhwP00mFc0DXeQwnhTrO5yYA/edit?usp=sharing  
-YouTube:  https://youtu.be/APrsvDn7j24  
-Homework:  https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter4/Homework/2/Src  
+Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter4/Lesson/Design-For-Testability-And-Mocking  
+slides: https://docs.google.com/presentation/d/1mwfRR9vtwnG1UnRUI8pjhwP00mFc0DXeQwnhTrO5yYA/edit?usp=sharing  
+YouTube: https://youtu.be/APrsvDn7j24  
+Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter4/Homework/2/Src  
 Wiki:  
 
 **Lesson 3: TDD**  
