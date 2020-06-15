@@ -209,34 +209,34 @@ Git:  https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter4/Lesson/Des
 slides:  https://docs.google.com/presentation/d/1mwfRR9vtwnG1UnRUI8pjhwP00mFc0DXeQwnhTrO5yYA/edit?usp=sharing  
 YouTube:  https://youtu.be/APrsvDn7j24  
 Homework:  https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter4/Homework/2/Src  
-Wiki:
+Wiki:  
 
 **Lesson 3: TDD**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter4/Lesson/TDD  
 slides: https://docs.google.com/presentation/d/1E9oLbLYKC_3yv5DFDzl9edzRt766D5awPr46Lp6lpKY/edit?usp=sharing  
 YouTube: https://youtu.be/NMaMjt9S30g  
-Homework:
-Wiki:
+Homework:  
+Wiki:  
 
 **Lesson 4: Integration vs unit tests**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter4/Lesson/Integration-Vs-UnitTesting  
 slides: https://docs.google.com/presentation/d/18yuCaldVBMAQYqGoRV7btf4lg_sCUJ1uWIv_OrxZ59M/edit?usp=sharing  
 YouTube: https://youtu.be/iZXw3KLbAmw  
-Homework:
-Wiki:
+Homework:  
+Wiki:  
 
 **Lesson 5: FluentAssertions, Autofixture**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter4/Lesson/AutofixtureAndFluentAssertions  
 slides: https://docs.google.com/presentation/d/1nO6DvOY2Mjd3w9NaQFMzG8rEmv8ePtPOiR4VBsDCg7Q/edit?usp=sharing  
 YouTube: https://youtu.be/b3qMg4pXJVs  
-Homework:
-Wiki:
+Homework:  
+Wiki:  
 
 **Lesson 6: Other types of testing**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter4/Lesson/Other-Types-Of-Tesing/Tests  
 slides: https://docs.google.com/presentation/d/1ByTOer7jl0kF2mAvdayUuNBtyYJxkYj_q0N0vIYgVJc/edit?usp=sharing  
 YouTube: https://youtu.be/-3dIhz-eMoo  
-Homework:
-Wiki:
+Homework:  
+Wiki:  
 
 To be continued...
