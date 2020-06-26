@@ -68,6 +68,8 @@ Youtube: https://youtu.be/2ZhiQ4lCHsA
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter1/Homework/10  
 Wiki:  
 
+**Exam**: https://forms.gle/TRZFX12DKJQJcFSV9
+
 ## Chapter 2: OOP
 **Lesson 1: Intro to paradigms, OOP and Encapsulation**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter2/Lesson/Encapsulation  
@@ -96,6 +98,8 @@ Slides: https://docs.google.com/presentation/d/1-mH8nZwtcZonV30kA-MQgf7kTe-pxfJN
 Youtube: https://youtu.be/qwovnjTdObI  
 Homework: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter2/Homework/4  
 Wiki:  
+
+**Exam**: https://forms.gle/zBrEekeT54MD3WcK7
 
 ## Chapter 3: Sweet C#
 **Lesson 1: C# goodies: lists and properties and enum**  
