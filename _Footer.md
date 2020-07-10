@@ -1,1 +1,1 @@
-![Boot Camp Banner](https://raw.githubusercontent.com/csinn/CSharp-From-Zero-To-Hero/master/Res/kaisi_banner.png)
+Does Kaisel know that the wiki is editable by anyone, please, if you are reading this, I'd change it.
