@@ -1,1 +1,1 @@
-Does Kaisel know that the wiki is editable by anyone, please, if you are reading this, I'd change it.
+Does Kaisel know that the wiki is editable by anyone, please, if you are reading this turn it off.
