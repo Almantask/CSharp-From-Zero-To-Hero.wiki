@@ -241,6 +241,45 @@ Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter4/Lesson/Othe
 slides: https://docs.google.com/presentation/d/1ByTOer7jl0kF2mAvdayUuNBtyYJxkYj_q0N0vIYgVJc/edit?usp=sharing  
 YouTube: https://youtu.be/-3dIhz-eMoo  
 Homework:  
+Wiki: 
+
+## Chapter 5: SOLID
+
+**Lesson 1: Single Responsibility Principle**  
+Git:  
+slides: https://docs.google.com/presentation/d/1TLrozvrn6briqE9DKboitZwewFbJSxVlq7pIzfI_0fc/edit?usp=sharing  
+YouTube: https://youtu.be/-yTzh_BxZAs  
+Homework:  
+Wiki: 
+
+**Lesson 2: Open-Closed Principle**  
+Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter5/Lesson/OCP  
+slides: https://docs.google.com/presentation/d/1B-q2UL2s7SMzi5P7hU_sJSpSsZ-0G8ZQJgqALEdxMjk/edit?usp=sharing  
+YouTube: https://youtu.be/HcMRjJKvF7g  
+Homework:  
 Wiki:  
+
+**Lesson 3: Liskov Substitution Principle**  
+Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter5/Lesson/LSP  
+slides: https://docs.google.com/presentation/d/1aqnqX55dp_gSxJNrYNGTtqz_vi_Z_aKV7xpSf5wPuJg/edit?usp=sharing  
+YouTube: https://youtu.be/y4C0Wedi114  
+Homework:  
+Wiki:  
+
+**Lesson 4: Interface Segregation Principle**  
+Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter5/Lesson/ISP  
+slides: https://docs.google.com/presentation/d/1tPKvQ7AFRSz94zK3FUF1eDErnQ4oMQgwsfdrNTKw9U4/edit?usp=sharing  
+YouTube: https://youtu.be/HkvmcLUKgzw  
+Homework:  
+Wiki:  
+
+**Lesson 5: Dependency Inversion Principle**  
+Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter5/Lesson/DIP  
+slides: https://docs.google.com/presentation/d/1hiSKCULC_kqfbAvT9F61AIRbfEJ4bIvDg8iaxnVIJxQ/edit#slide=id.p  
+YouTube: https://youtu.be/vwZdC7mHAJg  
+Homework:  
+Wiki:  
+
+## Chapter 6: Design Patterns
 
 To be continued...
