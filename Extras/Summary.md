@@ -261,7 +261,7 @@ Wiki:
 
 **Lesson 3: Liskov Substitution Principle**  
 Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter5/Lesson/LSP  
-slides: https://docs.google.com/presentation/d/1aqnqX55dp_gSxJNrYNGTtqz_vi_Z_aKV7xpSf5wPuJg/edit?usp=sharing  
+slides: https://docs.google.com/presentation/d/1aqnqX55dp_gSxJNrYNGTtqz_vi_Z_aKV7xpSf5wPuJg/edit?usp=drivesdk  
 YouTube: https://youtu.be/y4C0Wedi114  
 Homework:  
 Wiki:  
