@@ -37,7 +37,7 @@ if(x == y)
 
 but this does not
 
-```
+```cs
 bool x = false;
 if(x == true)
 {
