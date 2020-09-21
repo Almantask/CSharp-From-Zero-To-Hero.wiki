@@ -24,7 +24,20 @@ if(condition)
 
 The scope (`{}`) is optional for one-liner statement, however it is recommended that you conventionally add the brackets. It's crucial that we do not miss the if statement branching logic and the extra brackets help even when they are not semantically needed.
 
-Please note that you don't have to explicitly say that something is true or false in your if statement, if you are working with a bool value.
+Condition is anything that evaluates to true or false. For example:
+`5 > 4` will return true. `4==0` will return false. It's mostly comparisons, such as: 
+- equal `==`
+- less than or equal to `<=`
+- less than `<`
+- more than `>`
+- more than or equal to `>=` 
+
+You can negate any condition using `!`. For example:
+`!true` evaluates to false.
+`!=` reads as not equal.
+`!(a > b)` not a more than be
+
+Please note that you don't have to explicitly say that something is true or false in your if statement if you are working with a bool value.
 For example:
 This requires explicit comparison
 
