@@ -49,3 +49,7 @@ public class LoggerToDb: ILogger
   }
 }
 ```
+
+Key semantic parts in the decorator are:
+- Has a component of decorated behaviour;
+- Component of decorator behaviour and decorator itself both implement the same interface.
