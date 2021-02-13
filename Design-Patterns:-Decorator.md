@@ -51,5 +51,56 @@ public class LoggerToDb: ILogger
 ```
 
 Key semantic parts in the decorator are:
-- Has a component of decorated behaviour;
-- Component of decorator behaviour and decorator itself both implement the same interface.
+- Has a component of decorated behaviour (ILogger);
+- Component of decorator behaviour and decorator itself both implement the same interface (ILogger).
+
+## Example
+
+```cs
+// logs to console
+var logger = new Logger();
+// logs to console and db
+var loggerWithDb = new LoggerWithDb(logger);
+loggerWithDb.Log("Hello");
+```
+
+## Managing multiple combinations of decorators
+
+There are two major ways of how multiple decorators could be managed: extension methods and builder pattern.
+
+### Builder pattern
+
+A builder could define how decorator is initialized on top of existing functionality. For example:
+```cs
+public class LoggerBuilder
+{
+  private ILogger _logger;
+
+  // We start from any logger, could already be decorated.
+  public LoggerBuilder(ILogger logger)
+  {
+    _logger = logger;
+  }
+
+  public LoggerBuilder()
+  {
+    // or plain console logger.
+    _logger = new Logger();
+  }
+
+  public LoggerBuilder WithDb()
+  {
+    _logger = new LoggerWithDb(_logger);
+   return this;
+  }
+
+  // Imagine there is one more behavior for logging
+  public LoggerBuilder WithFile()
+  {
+    _logger = new LoggerWithFile(_logger);
+    return this;
+  }
+  
+  public void Build() => _logger; 
+}
+```
