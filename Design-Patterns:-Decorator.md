@@ -104,3 +104,30 @@ public class LoggerBuilder
   public void Build() => _logger; 
 }
 ```
+
+#### Example
+
+var logger = new LoggerBuilder()
+                 .WithDb()
+                 .WithFile()
+                 .Build();
+
+### Extension methods
+
+The same thing we did with a builder pattern can be done in a static extensions class. The end result is that we won't even need an extra class for decorations:
+
+```cs
+public static class LoggerDecorators
+{
+  public static ILogger WithDb(this ILogger logger) => new LoggerWithDb(logger);
+  public static ILogger WithFile(this ILogger logger) => new LoggerWithFile(logger);
+}
+```
+
+#### Example
+
+```cs
+var logger = new Logger()
+                 .WithDb()
+                 .WithFile();
+```
