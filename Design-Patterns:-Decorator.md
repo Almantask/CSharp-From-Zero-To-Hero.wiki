@@ -37,8 +37,9 @@ public class LoggerToDb: ILogger
 
   public void Log(string text)
   {
+    // We do the same as the decorated...
     _logger.Log(text);
-    // Order in this case doesn't matter.
+    // ... and a little more.
     LogToDb(text);
   }
 
