@@ -107,10 +107,12 @@ public class LoggerBuilder
 
 #### Example
 
+```cs
 var logger = new LoggerBuilder()
                  .WithDb()
                  .WithFile()
                  .Build();
+```
 
 ### Extension methods
 
