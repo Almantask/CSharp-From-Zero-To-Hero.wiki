@@ -282,4 +282,30 @@ Wiki:
 
 ## Chapter 6: Design Patterns
 
-To be continued...
+**Lesson 1: Introduction to Design Patterns: Strategy vs Command**  
+Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter6/Lesson%2FStrategy-Command  
+Slides: https://docs.google.com/presentation/d/13dRZhpGZmEnl71J6xeQgtyM2I9NEdeu_qQr3HtHmlQs/edit?usp=sharing  
+YouTube: https://youtu.be/SCN2euakVx8  
+
+**Lesson 2: Singleton and Facade**  
+Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter6/Lesson%2FSingleton-Facade  
+Slides: https://docs.google.com/presentation/d/1ypzG5xEqALrNgiIZ3O_-YUNdmiya9inZM5xqBX-WzuI/edit?usp=sharing  
+YouTube: https://youtu.be/ELPzM7BOb3E  
+
+**Lesson 3: State, NullObject, Bridge**  
+Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter6/Lesson/State-Bridge-NullObject  
+Slides: https://docs.google.com/presentation/d/11QKvmW8VBWifC9jXnsiUMu5VF4GLxKue9-Y-LjCD8s4/edit?usp=sharing  
+YouTube: https://youtu.be/s1wdHr1hSZU 
+
+**Lesson 4: Mediator and Observer**  
+Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter6/Lesson/Mediator-Observer  
+Slides: https://docs.google.com/presentation/d/1sNYuqVkEwjBohUHW4fwGuE4TYDHA9k2CFGg3UacjPoo/edit?usp=sharing  
+Youtube: https://youtu.be/mVNg2_3Y2Ms  
+
+**Lesson 5: Builder and Decorator**  
+Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter6/Lesson%2FDecorator-Builder
+Youtube: https://youtu.be/e9NTdmUwjpw  
+
+**Lesson 6: Adapter and Chain of Responsibility**  
+Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter6/Lesson%2FAdapter-ChainOfResponsibility
+Youtube: https://youtu.be/o4wR-JLb-KI  
