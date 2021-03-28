@@ -303,9 +303,9 @@ Slides: https://docs.google.com/presentation/d/1sNYuqVkEwjBohUHW4fwGuE4TYDHA9k2C
 Youtube: https://youtu.be/mVNg2_3Y2Ms  
 
 **Lesson 5: Builder and Decorator**  
-Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter6/Lesson%2FDecorator-Builder
+Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter6/Lesson%2FDecorator-Builder  
 Youtube: https://youtu.be/e9NTdmUwjpw  
 
 **Lesson 6: Adapter and Chain of Responsibility**  
-Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter6/Lesson%2FAdapter-ChainOfResponsibility
+Git: https://github.com/csinn/CSharp-From-Zero-To-Hero/tree/Chapter6/Lesson%2FAdapter-ChainOfResponsibility  
 Youtube: https://youtu.be/o4wR-JLb-KI  
