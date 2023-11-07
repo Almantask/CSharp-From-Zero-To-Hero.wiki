@@ -54,4 +54,6 @@ Commit moves files from staging area to local repository
 Remote is just like your local repository, but except it being native to your local machine, it's native to whatever git hosting service you are using.
 In other words, remote repository has is like local repository of some commit. Like local repository, it holds all the changes in history.
 
-TODO: Finish.
+### Homework
+
+Create a PR to [master](https://github.com/Almantask/CSharp-From-Zero-To-Hero.git) of bootcamp for homework 1.
